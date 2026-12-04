@@ -1,0 +1,1 @@
+"""longtext image generation evaluation."""

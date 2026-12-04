@@ -1,0 +1,2 @@
+# Training and inference dependencies; install FlashAttention with scripts/install.sh.
+-r requirements/train.txt

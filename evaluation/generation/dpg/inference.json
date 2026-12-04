@@ -1,0 +1,15 @@
+{
+  "task": "generation",
+  "options": {
+    "cfg_scale": 4.0,
+    "cfg_interval": [
+      0.0,
+      1.0
+    ],
+    "cfg_renorm_min": 0.0,
+    "timestep_shift": 3.0,
+    "num_timesteps": 50,
+    "resolution": 1024,
+    "think": false
+  }
+}

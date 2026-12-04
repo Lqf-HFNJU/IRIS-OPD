@@ -1,0 +1,29 @@
+IRIS-OPD
+
+Original IRIS-OPD code is distributed under the Apache License, Version 2.0.
+
+This distribution includes source derived from BAGEL (ByteDance-Seed) and
+UniRL (Tencent-Hunyuan). Their root Apache-2.0 license texts and original
+copyright notices are preserved under third_party/bagel/ and third_party/unirl/.
+Bundled sources also retain the following source-specific license notices:
+
+- The DiT-derived modeling_utils.py files name Facebook and ByteDance and
+  declare CC BY-NC 4.0. The original DiT license is included in
+  third_party/bagel/LICENSE-DiT and third_party/unirl/LICENSE-DiT.
+- The TaylorSeer helpers retain references to copied and adapted sources from
+  Shenyi-Z/TaylorSeer's TaylorSeers-xDiT directory. That upstream project's
+  GPL-3.0 license text is included in third_party/bagel/LICENSE-TaylorSeer and
+  third_party/unirl/LICENSE-TaylorSeer.
+
+The project-level Apache-2.0 license does not replace these third-party terms.
+Exact source paths, upstream references and local modifications are described
+in third_party/README.md.
+
+Benchmark implementations under evaluation/ retain their upstream attribution;
+source references are recorded in the corresponding code headers, and applicable
+license notices remain in each benchmark directory. General acknowledgments are
+collected in evaluation/README.md.
+The Apache-2.0 license from T2I-ReasonBench's evaluation/Qwen2.5-VL source
+directory is included in evaluation/generation/t2i_reasonbench/LICENSE.
+Model weights and datasets are not relicensed by this code release; their
+original providers' licenses and access conditions apply.

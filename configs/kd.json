@@ -1,0 +1,15 @@
+{
+  "method": "kd",
+  "model": "downloads/models/ByteDance-Seed/BAGEL-7B-MoT",
+  "batch_size": {
+    "U": 96,
+    "G": 48,
+    "E": 48
+  },
+  "steps": 800,
+  "learning_rate": 5e-06,
+  "ema_decay": 0.995,
+  "max_response_tokens": 8192,
+  "seed": 13,
+  "state_source": "student"
+}

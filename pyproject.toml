@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iris-opd"
+version = "0.1.0"
+description = "Unified multimodal on-policy distillation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+
+[tool.setuptools.packages.find]
+include = ["iris_opd*", "evaluation*", "demo*", "third_party*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"*" = ["LICENSE*", "NOTICE", "*.json", "*.jsonl", "*.yaml", "*.yml", "*.md", "*.txt", "*.csv", "*.sh"]

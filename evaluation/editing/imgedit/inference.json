@@ -1,0 +1,16 @@
+{
+  "task": "editing",
+  "options": {
+    "cfg_text_scale": 4.0,
+    "cfg_img_scale": 1.5,
+    "cfg_interval": [
+      0.0,
+      1.0
+    ],
+    "cfg_renorm_min": 0.0,
+    "cfg_renorm_type": "text_channel",
+    "timestep_shift": 3.0,
+    "num_timesteps": 50,
+    "think": false
+  }
+}
