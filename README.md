@@ -176,6 +176,19 @@ bash scripts/train/opd.sh
 For SFT or KD, run `bash scripts/train/sft.sh` or `bash scripts/train/kd.sh`.
 Configuration and data options are documented in the script comments.
 
+## Citation
+
+If you find IRIS-OPD useful, please cite:
+
+```bibtex
+@misc{lu2026irisopd,
+  title  = {Unifying Expert Distillation for Multimodal Understanding and Generation},
+  author = {Lu, Quanfeng and Wang, Yike and Lei, Yuheng and Liang, Haotian and
+            Guo, Jiayan and He, Sijun and Luo, Ping},
+  year   = {2026},
+  url    = {https://github.com/Lqf-HFNJU/IRIS-OPD}
+}
+```
 
 ## License and acknowledgments
 
