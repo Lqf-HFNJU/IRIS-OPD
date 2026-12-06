@@ -5,7 +5,7 @@ import io
 import itertools
 import threading
 import time
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, ProxyHandler, build_opener
 
 PROTOCOL = "iris-opd-teacher-v1"
@@ -70,7 +70,12 @@ class TeacherClient:
             except HTTPError as error:
                 if error.code != 503 or attempt == 2:
                     raise
-                time.sleep(min(0.5 * 2 ** attempt, 2.0))
+            except (URLError, ConnectionError) as error:
+                # Teacher queries are stateless, so a refused or dropped connection
+                # (e.g. a restarting teacher) is safe to resend. Timeouts are not retried.
+                if isinstance(getattr(error, "reason", None), TimeoutError) or attempt == 2:
+                    raise
+            time.sleep(min(0.5 * 2 ** attempt, 2.0))
         if len(raw) != size:
             raise ValueError("Incomplete teacher reply")
         result = decode(raw)
