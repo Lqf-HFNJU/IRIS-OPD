@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="assets/IRIS-OPD.pdf">Paper</a> ·
+  <a href="[assets/IRIS-OPD.pdf](https://arxiv.org/pdf/2612.06875)">Paper</a> ·
   <a href="https://huggingface.co/hflqf88888/IRIS-OPD-7B">Model</a> ·
   <a href="https://huggingface.co/datasets/hflqf88888/IRIS-OPD-data">Data</a> ·
   <a href="#quickstart">Quickstart</a> ·
