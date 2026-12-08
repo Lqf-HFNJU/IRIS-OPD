@@ -181,12 +181,14 @@ Configuration and data options are documented in the script comments.
 If you find IRIS-OPD useful, please cite:
 
 ```bibtex
-@misc{lu2026irisopd,
-  title  = {Unifying Expert Distillation for Multimodal Understanding and Generation},
-  author = {Lu, Quanfeng and Wang, Yike and Lei, Yuheng and Liang, Haotian and
-            Guo, Jiayan and He, Sijun and Luo, Ping},
-  year   = {2026},
-  url    = {https://github.com/Lqf-HFNJU/IRIS-OPD}
+@misc{lu2026unifyingexpertdistillationmultimodal,
+      title={Unifying Expert Distillation for Multimodal Understanding and Generation},
+      author={Quanfeng Lu and Yike Wang and Yuheng Lei and Haotian Liang and Jiayuan Guo and Sijun He and Ping Luo},
+      year={2026},
+      eprint={2612.06875},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.06875},
 }
 ```
 
