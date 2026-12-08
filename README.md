@@ -4,14 +4,13 @@
   <strong><a href="assets/IRIS-OPD.pdf">Unifying Expert Distillation for Multimodal Understanding and Generation</a></strong>
 </p>
 
-<p align="center">
-  <a href="https://arxiv.org/pdf/2612.06875">Paper</a> ·
-  <a href="https://huggingface.co/hflqf88888/IRIS-OPD-7B">Model</a> ·
-  <a href="https://huggingface.co/datasets/hflqf88888/IRIS-OPD-data">Data</a> ·
-  <a href="#quickstart">Quickstart</a> ·
-  <a href="#evaluation">Evaluation</a> ·
-  <a href="#training">Training</a>
-</p>
+<div align="center">
+
+[![Paper](https://img.shields.io/badge/arXiv-2612.06875-b31b1b.svg)](https://arxiv.org/pdf/2612.06875)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-FFD21E)](https://huggingface.co/hflqf88888/IRIS-OPD-7B)
+[![Data](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Data-FFD21E)](https://huggingface.co/datasets/hflqf88888/IRIS-OPD-data)
+
+</div>
 
 IRIS-OPD brings task-specific teachers together to improve one BAGEL model across
 multimodal understanding, image generation, and image editing. The code supports
